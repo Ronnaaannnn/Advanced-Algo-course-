@@ -1,0 +1,4 @@
+n_items,lower_bound,ffd_bins,sa_bins,ffd_time_ms,sa_time_ms,ffd_excess_pct,sa_excess_pct
+50,21,21,21,0.03,21.38,0.0,0.0
+200,78,79,79,0.19,66.38,1.28,1.28
+500,202,204,204,1.03,163.67,0.99,0.99

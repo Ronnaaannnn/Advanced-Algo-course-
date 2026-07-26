@@ -1,0 +1,5 @@
+workers,threading_ms,multiprocessing_ms,speedup_threading,speedup_multiprocessing
+1,117.19,117.19,1.0,1.0
+2,340.93,280.43,0.344,0.418
+4,408.15,555.3,0.287,0.211
+8,386.5,1252.72,0.303,0.094
